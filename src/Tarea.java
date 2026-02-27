@@ -4,6 +4,7 @@ public class Tarea {
 
     public Tarea(String descripcion) {
         this.descripcion = descripcion;
+        this.terminada = false;
     }
 
     public String getDescripcion() {
