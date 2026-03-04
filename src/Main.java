@@ -29,13 +29,15 @@ public class Main {
 
     private static void inicializarMenu() {
         menu.put(1, Main::añadirTarea);
-        menu.put(2, () -> ejecutando = false);
+        menu.put(2, gestor::mostrarTareas);
+        menu.put(3, () -> ejecutando = false);
     }
 
     private static void mostrarMenu() {
         System.out.println("\n=== Gestor de tareas ===");
         System.out.println("1. Añadir tarea");
-        System.out.println("2. Salir");
+        System.out.println("2. Listar tareas");
+        System.out.println("3. Salir");
         System.out.println("========================");
         System.out.print("Seleccione una opción: ");
     }
